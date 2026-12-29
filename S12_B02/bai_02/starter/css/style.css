@@ -172,7 +172,7 @@ main {
   color: #ffffff;
   background-color: #1d4ed8;
 }
-
+/* ===== Bố cục màn hình lớn (từ 768px) ===== */
 @media (min-width: 768px) {
   .site-header {
     padding: 12px 32px;
